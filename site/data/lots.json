@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:46:23+00:00",
+ "updated": "2026-12-01T11:09:01+00:00",
  "source": "encheres-domaine.gouv.fr — categorie High tech (46)",
  "count": 221,
  "lots": [
@@ -75,8 +75,8 @@
    "sku": "2608ADM1BR333117",
    "lot": 230,
    "name": "Photocopieur et module finition CANON",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 100,
@@ -123,15 +123,17 @@
    "km": 112,
    "heures": 1.18,
    "lat": 48.36311,
-   "lon": 2.985074
+   "lon": 2.985074,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 393042,
    "sku": "2609ADM1BR346873",
    "lot": 190,
    "name": "Lecteur de plan Unic",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 50,
@@ -168,7 +170,9 @@
    "km": 23,
    "heures": 0.24,
    "lat": 49.035103,
-   "lon": 2.078252
+   "lon": 2.078252,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 392678,
@@ -214,8 +218,8 @@
    "heures": 4.85,
    "lat": 45.764382,
    "lon": 3.134383,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 376791,
@@ -1751,8 +1755,8 @@
    "sku": "2610ADM1BR383623",
    "lot": 142,
    "name": "Lot de surfaces de contrôle DIGIDESIGN (Avid) ICON D-Command",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 600,
@@ -1801,15 +1805,17 @@
    "km": 29,
    "heures": 0.31,
    "lat": 48.803605,
-   "lon": 2.388921
+   "lon": 2.388921,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 383632,
    "sku": "2610ADM1BR383632",
    "lot": 143,
    "name": "Console Digidesign 003 AVID",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 100,
@@ -1846,15 +1852,17 @@
    "km": 29,
    "heures": 0.31,
    "lat": 48.803605,
-   "lon": 2.388921
+   "lon": 2.388921,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 383647,
    "sku": "2610ADM1BR383647",
    "lot": 144,
    "name": "Système surround studio / post-production FAR",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 200,
@@ -1901,15 +1909,17 @@
    "km": 29,
    "heures": 0.31,
    "lat": 48.803605,
-   "lon": 2.388921
+   "lon": 2.388921,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 390184,
    "sku": "2611ADM1BR390184",
    "lot": 179,
    "name": "Lot de 2 objectifs CANON à monture EF, série L",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 200,
@@ -1962,15 +1972,17 @@
    "km": 29,
    "heures": 0.31,
    "lat": 48.803605,
-   "lon": 2.388921
+   "lon": 2.388921,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 390202,
    "sku": "2611ADM1BR390202",
    "lot": 180,
    "name": "Lot de 4 objectifs NIKON",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 200,
@@ -2027,7 +2039,9 @@
    "km": 29,
    "heures": 0.31,
    "lat": 48.803605,
-   "lon": 2.388921
+   "lon": 2.388921,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 389546,
@@ -2073,8 +2087,8 @@
    "heures": 4.74,
    "lat": 45.816972,
    "lon": 1.261016,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 389549,
@@ -2122,8 +2136,8 @@
    "heures": 4.74,
    "lat": 45.816972,
    "lon": 1.261016,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 373103,
@@ -5757,8 +5771,8 @@
    "heures": 9.2,
    "lat": 43.278578,
    "lon": 5.392632,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 387324,
@@ -5800,8 +5814,8 @@
    "heures": 9.2,
    "lat": 43.278578,
    "lon": 5.392632,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 381935,
@@ -6932,8 +6946,8 @@
    "sku": "2610ADM1BR378842",
    "lot": 174,
    "name": "Appareil photo NIKON D850",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 1000,
@@ -6968,7 +6982,9 @@
    "km": 19,
    "heures": 0.2,
    "lat": 48.853989,
-   "lon": 2.305537
+   "lon": 2.305537,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 360066,
@@ -7020,8 +7036,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 395782,
@@ -7033,7 +7049,7 @@
    "start": "2026-11-27T08:00:00+00:00",
    "end": "2026-12-01T13:00:00+00:00",
    "price": 70,
-   "bid": 70,
+   "bid": 75,
    "reserve": 0,
    "pro": true,
    "auction": 700,
@@ -7091,8 +7107,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 363067,
@@ -7104,7 +7120,7 @@
    "start": "2026-11-27T08:00:00+00:00",
    "end": "2026-12-01T13:00:00+00:00",
    "price": 100,
-   "bid": 105,
+   "bid": 110,
    "reserve": null,
    "pro": false,
    "auction": 700,
@@ -7142,8 +7158,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 354879,
@@ -7155,7 +7171,7 @@
    "start": "2026-11-27T08:00:00+00:00",
    "end": "2026-12-01T13:00:00+00:00",
    "price": 60,
-   "bid": 65,
+   "bid": 75,
    "reserve": null,
    "pro": false,
    "auction": 700,
@@ -7191,8 +7207,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 354869,
@@ -7204,7 +7220,7 @@
    "start": "2026-11-27T08:00:00+00:00",
    "end": "2026-12-01T13:00:00+00:00",
    "price": 40,
-   "bid": 130,
+   "bid": 135,
    "reserve": null,
    "pro": false,
    "auction": 700,
@@ -7244,8 +7260,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 363205,
@@ -7293,8 +7309,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 354946,
@@ -7340,8 +7356,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 257528,
@@ -7395,8 +7411,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 358643,
@@ -7448,8 +7464,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 396573,
@@ -7503,8 +7519,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 396561,
@@ -7556,8 +7572,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 396877,
@@ -7569,7 +7585,7 @@
    "start": "2026-11-27T08:00:00+00:00",
    "end": "2026-12-01T13:00:00+00:00",
    "price": 100,
-   "bid": 115,
+   "bid": 140,
    "reserve": 0,
    "pro": true,
    "auction": 700,
@@ -7621,8 +7637,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 379947,
@@ -7666,8 +7682,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 345772,
@@ -7679,7 +7695,7 @@
    "start": "2026-11-27T08:00:00+00:00",
    "end": "2026-12-01T13:00:00+00:00",
    "price": 180,
-   "bid": 185,
+   "bid": 210,
    "reserve": null,
    "pro": true,
    "auction": 700,
@@ -7729,8 +7745,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 345773,
@@ -7742,7 +7758,7 @@
    "start": "2026-11-27T08:00:00+00:00",
    "end": "2026-12-01T13:00:00+00:00",
    "price": 200,
-   "bid": 200,
+   "bid": 240,
    "reserve": null,
    "pro": true,
    "auction": 700,
@@ -7786,8 +7802,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 345777,
@@ -7799,7 +7815,7 @@
    "start": "2026-11-27T08:00:00+00:00",
    "end": "2026-12-01T13:00:00+00:00",
    "price": 80,
-   "bid": 80,
+   "bid": 105,
    "reserve": null,
    "pro": false,
    "auction": 700,
@@ -7857,8 +7873,8 @@
    "heures": 4.67,
    "lat": 45.884436,
    "lon": 3.109021,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 396495,
@@ -8471,8 +8487,8 @@
    "sku": "2609ADM1BR351848",
    "lot": 129,
    "name": "Vidéo-projecteur OPTOMA LASER 4 K ZK750",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 5000,
@@ -8505,15 +8521,17 @@
    "km": 3,
    "heures": 0.03,
    "lat": 48.897514,
-   "lon": 2.094483
+   "lon": 2.094483,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 393000,
    "sku": "2610ADM1BR367474",
    "lot": 221,
    "name": "Photocopieur multifonction Xerox WorkCenter 7835",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 100,
@@ -8554,7 +8572,9 @@
    "km": 3,
    "heures": 0.03,
    "lat": 48.897514,
-   "lon": 2.094483
+   "lon": 2.094483,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 386941,
@@ -8600,8 +8620,8 @@
    "heures": 5.91,
    "lat": 45.06021,
    "lon": 3.104231,
-   "bidCheckedAt": "2026-12-01T07:46:23+00:00",
-   "bidCheckAttemptedAt": "2026-12-01T07:46:23+00:00"
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 389513,
@@ -10907,12 +10927,12 @@
    "sku": "2611ADM1BR387006",
    "lot": 177,
    "name": "Lot de 20 unités centrales DELL OPTIPLEX",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 260,
    "reserve": 200,
    "pro": false,
    "auction": 712,
@@ -10947,19 +10967,21 @@
    "km": 13,
    "heures": 0.14,
    "lat": 48.791625,
-   "lon": 2.15027
+   "lon": 2.15027,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 387008,
    "sku": "2611ADM1BR387008",
    "lot": 178,
    "name": "Lot de 20 unités centrales DELL OPTIPLEX",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 230,
    "reserve": 200,
    "pro": false,
    "auction": 712,
@@ -10994,15 +11016,17 @@
    "km": 13,
    "heures": 0.14,
    "lat": 48.791625,
-   "lon": 2.15027
+   "lon": 2.15027,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 384762,
    "sku": "2610ADM1BR384762",
    "lot": 141,
    "name": "Projecteur de diapositives KODAK",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 80,
@@ -11037,19 +11061,21 @@
    "km": 49,
    "heures": 0.52,
    "lat": 48.939997,
-   "lon": 2.617096
+   "lon": 2.617096,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 392814,
    "sku": "2607ADM1BR318942",
    "lot": 231,
    "name": "Lot d'ensemble sonos",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 100,
-   "bid": null,
+   "bid": 105,
    "reserve": 100,
    "pro": false,
    "auction": 712,
@@ -11094,15 +11120,17 @@
    "km": 49,
    "heures": 0.52,
    "lat": 48.939997,
-   "lon": 2.617096
+   "lon": 2.617096,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 393060,
    "sku": "2609ADM1BR357211",
    "lot": 191,
    "name": "Lot de 4 tableaux Numériques Interactifs (TNI) PROMETHEAN",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 50,
@@ -11141,15 +11169,17 @@
    "km": 33,
    "heures": 0.35,
    "lat": 48.848961,
-   "lon": 2.453968
+   "lon": 2.453968,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   },
   {
    "id": 396702,
    "sku": "2611ADM1BR396702",
    "lot": 229,
    "name": "Solution de files d’attente QMATIC",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-01T08:00:00+00:00",
    "end": "2026-12-04T13:00:00+00:00",
    "price": 1000,
@@ -11186,7 +11216,9 @@
    "km": 16,
    "heures": 0.17,
    "lat": 48.78274,
-   "lon": 2.190937
+   "lon": 2.190937,
+   "bidCheckedAt": "2026-12-01T11:09:01+00:00",
+   "bidCheckAttemptedAt": "2026-12-01T11:09:01+00:00"
   }
  ]
 }
