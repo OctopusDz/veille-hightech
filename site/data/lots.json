@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:41:02+00:00",
+ "updated": "2026-12-07T11:09:11+00:00",
  "source": "encheres-domaine.gouv.fr — categorie High tech (46)",
  "count": 273,
  "lots": [
@@ -1968,7 +1968,7 @@
    "id": 405136,
    "sku": "261233BA405136",
    "lot": 283,
-   "name": "Drône MAVIC",
+   "name": "Drone MAVIC",
    "status": 13,
    "statusLabel": "Vente à venir",
    "start": "2026-12-14T08:00:00+00:00",
@@ -1981,7 +1981,7 @@
    "org": "BORDEAUX",
    "url": "https://encheres-domaine.gouv.fr/lot/drone-mavic.html",
    "urlKey": "drone-mavic",
-   "desc": "Drône MAVIC DJI R2S, modèle DA2SUE1, avec radiocommande RC231, 4 batteries, un chargeur intélligzent, un support et un système de larguage, dans sa sacoche. Non testé. L'acheteur s'engage à respecter la lesgislation en vigueur concernant ce type de matériel. Visite et enlèvement uniquement sur RDV par mail à cav033.dnid@dgfip.finances.gouv.fr AGRASC 317845/683770",
+   "desc": "Drone MAVIC DJI R2S, modèle DA2SUE1, avec radiocommande RC231, 4 batteries, un chargeur intelligent, un support et un système de larguage, dans sa sacoche. Non testé. L'acheteur s'engage à respecter la lesgislation en vigueur concernant ce type de matériel. Visite et enlèvement uniquement sur RDV par mail : cav033.dnid@dgfip.finances.gouv.fr AGRASC 317845/683770",
    "bidVerified": true,
    "depotId": 31777,
    "depot": "MAGASIN DOMANIAL BORDEAUX",
@@ -2269,7 +2269,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 30,
-   "bid": 85,
+   "bid": 95,
    "reserve": null,
    "pro": false,
    "auction": 702,
@@ -2327,8 +2327,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376371,
@@ -2340,7 +2340,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 80,
-   "bid": 105,
+   "bid": 135,
    "reserve": null,
    "pro": true,
    "auction": 702,
@@ -2386,8 +2386,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376403,
@@ -2399,7 +2399,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 80,
-   "bid": 110,
+   "bid": 140,
    "reserve": null,
    "pro": true,
    "auction": 702,
@@ -2447,8 +2447,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376391,
@@ -2460,7 +2460,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 90,
-   "bid": 120,
+   "bid": 160,
    "reserve": null,
    "pro": true,
    "auction": 702,
@@ -2512,8 +2512,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376385,
@@ -2525,7 +2525,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 80,
-   "bid": 105,
+   "bid": 135,
    "reserve": null,
    "pro": true,
    "auction": 702,
@@ -2573,8 +2573,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376350,
@@ -2586,7 +2586,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 90,
-   "bid": 120,
+   "bid": 150,
    "reserve": null,
    "pro": true,
    "auction": 702,
@@ -2642,8 +2642,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376310,
@@ -2655,7 +2655,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 80,
-   "bid": 105,
+   "bid": 135,
    "reserve": null,
    "pro": true,
    "auction": 702,
@@ -2703,8 +2703,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376363,
@@ -2716,7 +2716,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 70,
-   "bid": 100,
+   "bid": 110,
    "reserve": null,
    "pro": true,
    "auction": 702,
@@ -2764,8 +2764,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376420,
@@ -2777,7 +2777,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 60,
-   "bid": 75,
+   "bid": 85,
    "reserve": null,
    "pro": true,
    "auction": 702,
@@ -2825,8 +2825,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 390629,
@@ -2898,8 +2898,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377929,
@@ -2953,8 +2953,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377943,
@@ -3002,8 +3002,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391205,
@@ -3071,8 +3071,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377931,
@@ -3126,8 +3126,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377927,
@@ -3181,8 +3181,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377938,
@@ -3232,8 +3232,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377934,
@@ -3287,8 +3287,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377689,
@@ -3338,8 +3338,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377691,
@@ -3385,8 +3385,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376541,
@@ -3398,7 +3398,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 120,
-   "bid": 360,
+   "bid": 380,
    "reserve": null,
    "pro": false,
    "auction": 702,
@@ -3448,8 +3448,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391052,
@@ -3507,8 +3507,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377697,
@@ -3562,8 +3562,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 390919,
@@ -3575,7 +3575,7 @@
    "start": "2026-12-04T11:00:00+00:00",
    "end": "2026-12-08T13:00:00+00:00",
    "price": 20,
-   "bid": 40,
+   "bid": 45,
    "reserve": 0,
    "pro": false,
    "auction": 702,
@@ -3623,8 +3623,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377940,
@@ -3676,8 +3676,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 398743,
@@ -3729,8 +3729,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 390216,
@@ -3794,8 +3794,8 @@
    "heures": 3.79,
    "lat": 47.331953,
    "lon": 5.033601,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 371891,
@@ -3839,8 +3839,8 @@
    "heures": 3.84,
    "lat": 47.309018,
    "lon": 5.062607,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 357348,
@@ -4240,8 +4240,8 @@
    "sku": "261069BR373103",
    "lot": 401,
    "name": "Cartouches et divers matériels pour imprimantes",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 150,
@@ -4286,15 +4286,17 @@
    "km": 522,
    "heures": 5.49,
    "lat": 45.785122,
-   "lon": 4.855506
+   "lon": 4.855506,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 379784,
    "sku": "260869BR333219",
    "lot": 397,
    "name": "Lot de 55 socles Lenovo",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
@@ -4337,19 +4339,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 377865,
    "sku": "261069BA377865",
    "lot": 453,
    "name": "Montre GARMIN Viviactive 5",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 50,
-   "bid": null,
+   "bid": 75,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -4382,19 +4386,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391260,
    "sku": "261169BA391260",
    "lot": 454,
    "name": "Lot de réveils, ampoules connectées et MP3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 50,
-   "bid": null,
+   "bid": 60,
    "reserve": 0,
    "pro": false,
    "auction": 653,
@@ -4457,19 +4463,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 353141,
    "sku": "260969BA353141",
    "lot": 455,
    "name": "Console de jeux Sony PS5",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 75,
-   "bid": null,
+   "bid": 400,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -4504,15 +4512,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391385,
    "sku": "261169BA391385",
    "lot": 456,
    "name": "Lot de console, casque rv et tapis de charge",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 70,
@@ -4575,19 +4585,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 353131,
    "sku": "260969BA353131",
    "lot": 457,
    "name": "Console PS5 et accessoires",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 150,
-   "bid": null,
+   "bid": 450,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -4630,15 +4642,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 392412,
    "sku": "261169BA392412",
    "lot": 458,
    "name": "Lot de tablettes et 1 vidéoprojecteur",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 50,
@@ -4685,19 +4699,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376702,
    "sku": "261069BA376702",
    "lot": 459,
    "name": "Lot appareils  High Tech",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 100,
-   "bid": null,
+   "bid": 110,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -4728,19 +4744,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 378604,
    "sku": "261069BA378604",
    "lot": 460,
    "name": "Microphones cardioides à condensateur RODE M5",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 20,
-   "bid": null,
+   "bid": 20,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -4771,19 +4789,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 390780,
    "sku": "261169BA390780",
    "lot": 461,
    "name": "Lot d'enceintes connectées",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 50,
-   "bid": null,
+   "bid": 50,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -4812,19 +4832,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 394577,
    "sku": "261169BA394577",
    "lot": 462,
    "name": "Airpods",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 50,
-   "bid": null,
+   "bid": 50,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -4855,15 +4877,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 394318,
    "sku": "261169BA394318",
    "lot": 463,
    "name": "Un lot d'ordinateur portable et de tablette",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 500,
@@ -4914,15 +4938,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 394462,
    "sku": "261169BA394462",
    "lot": 464,
    "name": "Lot de matériel informatique",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 500,
@@ -4961,15 +4987,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 371535,
    "sku": "261069BA371535",
    "lot": 465,
    "name": "APPLE Ipad mini 6",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 50,
@@ -5004,19 +5032,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283315,
    "sku": "260569BA283315",
    "lot": 466,
    "name": "Tablette GALAXY S9 Ultra",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 270,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5051,15 +5081,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283317,
    "sku": "260569BA283317",
    "lot": 467,
    "name": "Tablette GALAXY TAB S9",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -5098,19 +5130,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283314,
    "sku": "260569BA283314",
    "lot": 468,
    "name": "Ipad  AIR 11",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 210,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5143,15 +5177,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283318,
    "sku": "260569BA283318",
    "lot": 469,
    "name": "Tablette GALAXY TAB S9 FE",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -5188,15 +5224,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283321,
    "sku": "260569BA283321",
    "lot": 470,
    "name": "Tablette GALAXY TAB S9 FE 5G",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
@@ -5233,19 +5271,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 373016,
    "sku": "261069BA373016",
    "lot": 471,
    "name": "Ipad AIR 11",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 200,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5278,19 +5318,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284292,
    "sku": "260569BA284292",
    "lot": 472,
    "name": "Ipad AIR 11",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 200,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5323,15 +5365,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 373022,
    "sku": "261069BA373022",
    "lot": 473,
    "name": "Ipad AIR 11",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -5368,15 +5412,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 373023,
    "sku": "261069BA373023",
    "lot": 474,
    "name": "Ipad AIR 11",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -5413,15 +5459,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284320,
    "sku": "260569BA284320",
    "lot": 475,
    "name": "Ipad AIR 11",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
@@ -5458,15 +5506,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 373030,
    "sku": "261069BA373030",
    "lot": 476,
    "name": "Ipad Pro 13",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -5503,19 +5553,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 373034,
    "sku": "261069BA373034",
    "lot": 477,
    "name": "Ipad pro 13",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 400,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5548,19 +5600,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284343,
    "sku": "260569BA284343",
    "lot": 478,
    "name": "Ipad pro 13",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 400,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5593,19 +5647,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376285,
    "sku": "261069BA376285",
    "lot": 479,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 410,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5638,19 +5694,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376297,
    "sku": "261069BA376297",
    "lot": 480,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 400,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5683,15 +5741,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284341,
    "sku": "260569BA284341",
    "lot": 481,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -5728,15 +5788,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376304,
    "sku": "261069BA376304",
    "lot": 482,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -5773,15 +5835,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376316,
    "sku": "261069BA376316",
    "lot": 483,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -5818,15 +5882,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284329,
    "sku": "260569BA284329",
    "lot": 484,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -5863,19 +5929,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376324,
    "sku": "261069BA376324",
    "lot": 485,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 410,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5908,15 +5976,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284364,
    "sku": "260569BA284364",
    "lot": 486,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -5953,19 +6023,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284348,
    "sku": "260569BA284348",
    "lot": 487,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 400,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -5998,15 +6070,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283327,
    "sku": "260569BA283327",
    "lot": 488,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -6043,19 +6117,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283324,
    "sku": "260569BA283324",
    "lot": 489,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 410,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -6088,19 +6164,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284337,
    "sku": "260569BA284337",
    "lot": 490,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 400,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -6133,19 +6211,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284376,
    "sku": "260569BA284376",
    "lot": 491,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 400,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -6178,15 +6258,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284378,
    "sku": "260569BA284378",
    "lot": 492,
    "name": "Macbook Air M3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -6223,19 +6305,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283332,
    "sku": "260569BA283332",
    "lot": 493,
    "name": "Ordinateur portable  ASUS Vivobook",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 200,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -6268,15 +6352,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284373,
    "sku": "260569BA284373",
    "lot": 494,
    "name": "Ordinateur Portable HP 17",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -6313,15 +6399,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376613,
    "sku": "261069BA376613",
    "lot": 495,
    "name": "Un ordinateur LENEVO",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 100,
@@ -6358,15 +6446,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376720,
    "sku": "261069BA376720",
    "lot": 496,
    "name": "Lot de PC / Tablettes",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -6399,15 +6489,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376713,
    "sku": "261069BA376713",
    "lot": 497,
    "name": "Un lot de  76 Téléphones",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -6440,15 +6532,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 394297,
    "sku": "261169BA394297",
    "lot": 498,
    "name": "Un lot de 122 téléphones portables",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
@@ -6487,15 +6581,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376430,
    "sku": "261069BA376430",
    "lot": 499,
    "name": "Lot de 104 téléphones portables",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 500,
@@ -6528,15 +6624,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376436,
    "sku": "261069BA376436",
    "lot": 500,
    "name": "Un lot de  100 téléphones portables",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -6569,15 +6667,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376442,
    "sku": "261069BA376442",
    "lot": 501,
    "name": "Un lot de 101 téléphones portables",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 300,
@@ -6610,15 +6710,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376459,
    "sku": "261069BA376459",
    "lot": 502,
    "name": "Un lot de 101 téléphones portables",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -6651,19 +6753,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284272,
    "sku": "260569BA284272",
    "lot": 503,
    "name": "Iphone 15",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 210,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -6694,19 +6798,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284274,
    "sku": "260569BA284274",
    "lot": 504,
    "name": "Iphone 16",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 250,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -6737,15 +6843,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369205,
    "sku": "261069BA369205",
    "lot": 505,
    "name": "Iphone 16 Pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
@@ -6780,19 +6888,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369444,
    "sku": "261069BA369444",
    "lot": 506,
    "name": "Iphone 16",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 250,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -6825,19 +6935,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369557,
    "sku": "261069BA369557",
    "lot": 507,
    "name": "Iphone 16 Pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
-   "bid": null,
+   "bid": 350,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -6870,15 +6982,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369576,
    "sku": "261069BA369576",
    "lot": 508,
    "name": "Iphone 16 Pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
@@ -6913,15 +7027,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369581,
    "sku": "261069BA369581",
    "lot": 509,
    "name": "Iphone 16 Pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
@@ -6958,15 +7074,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369594,
    "sku": "261069BA369594",
    "lot": 510,
    "name": "Iphone 16",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
@@ -7003,19 +7121,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369599,
    "sku": "261069BA369599",
    "lot": 511,
    "name": "Iphone 15",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 210,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7048,19 +7168,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283338,
    "sku": "260569BA283338",
    "lot": 512,
    "name": "Iphone 15",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 210,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7093,19 +7215,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283342,
    "sku": "260569BA283342",
    "lot": 513,
    "name": "Iphone 16 Pro Max",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 400,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7138,19 +7262,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283353,
    "sku": "260569BA283353",
    "lot": 514,
    "name": "SAMSUNG S24 Ultra",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 220,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7187,19 +7313,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284289,
    "sku": "260569BA284289",
    "lot": 515,
    "name": "Iphone 16",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 260,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7232,19 +7360,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284120,
    "sku": "260569BA284120",
    "lot": 516,
    "name": "Iphone 14",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 150,
-   "bid": null,
+   "bid": 150,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7277,19 +7407,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 284267,
    "sku": "260569BA284267",
    "lot": 517,
    "name": "SAMSUNG Galaxy S24 Ultra",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
-   "bid": null,
+   "bid": 200,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7324,19 +7456,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369635,
    "sku": "261069BA369635",
    "lot": 518,
    "name": "Iphone 16",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 250,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7369,19 +7503,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369647,
    "sku": "261069BA369647",
    "lot": 519,
    "name": "Iphone 16",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 250,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7414,15 +7550,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369656,
    "sku": "261069BA369656",
    "lot": 520,
    "name": "Iphone 16 pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
@@ -7459,15 +7597,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369666,
    "sku": "261069BA369666",
    "lot": 521,
    "name": "Iphone 16 pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
@@ -7504,19 +7644,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369669,
    "sku": "261069BA369669",
    "lot": 522,
    "name": "Iphone 16 pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
-   "bid": null,
+   "bid": 360,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7549,15 +7691,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369684,
    "sku": "261069BA369684",
    "lot": 523,
    "name": "Iphone 16 pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
@@ -7594,19 +7738,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369695,
    "sku": "261069BA369695",
    "lot": 524,
    "name": "Iphone 16 pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
-   "bid": null,
+   "bid": 350,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7639,15 +7785,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283438,
    "sku": "260569BA283438",
    "lot": 525,
    "name": "Iphone 16 pro",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 350,
@@ -7684,15 +7832,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369717,
    "sku": "261069BA369717",
    "lot": 526,
    "name": "Iphone 16 Pro max",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -7729,19 +7879,21 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 369729,
    "sku": "261069BA369729",
    "lot": 527,
    "name": "Iphone 16 Pro max",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
-   "bid": null,
+   "bid": 400,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -7774,15 +7926,17 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 283442,
    "sku": "260569BA283442",
    "lot": 528,
    "name": "Iphone 16 Pro max",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 400,
@@ -7825,7 +7979,9 @@
    "km": 525,
    "heures": 5.53,
    "lat": 45.760703,
-   "lon": 4.854636
+   "lon": 4.854636,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 387322,
@@ -7867,8 +8023,8 @@
    "heures": 9.2,
    "lat": 43.278578,
    "lon": 5.392632,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 387324,
@@ -7910,16 +8066,16 @@
    "heures": 9.2,
    "lat": 43.278578,
    "lon": 5.392632,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 381935,
    "sku": "261013BA381935",
    "lot": 333,
    "name": "Enceinte JBL Flip5",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 30,
@@ -7956,15 +8112,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 357680,
    "sku": "260913BA357680",
    "lot": 334,
    "name": "Enceinte sans fil BOSE",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 50,
@@ -8013,15 +8171,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 379507,
    "sku": "261013BA379507",
    "lot": 335,
    "name": "Lot de 4 APPLE Iphone",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 120,
@@ -8062,19 +8222,21 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391144,
    "sku": "261120BA391144",
    "lot": 336,
    "name": "Lot d'écouteurs APPLE",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 100,
-   "bid": null,
+   "bid": 100,
    "reserve": 0,
    "pro": false,
    "auction": 676,
@@ -8107,15 +8269,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 379548,
    "sku": "261013BA379548",
    "lot": 337,
    "name": "Lot de 9 téléphones portables",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 100,
@@ -8160,15 +8324,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 379472,
    "sku": "261013BA379472",
    "lot": 338,
    "name": "Lot de 4 Ordinateurs portables",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 200,
@@ -8229,15 +8395,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 386175,
    "sku": "261013BA386175",
    "lot": 339,
    "name": "Lot APPLE téléphones et accessoires",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 50,
@@ -8296,15 +8464,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 395369,
    "sku": "261120BA395369",
    "lot": 340,
    "name": "Lot téléphones, informatique",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 100,
@@ -8363,15 +8533,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 379555,
    "sku": "261013BA379555",
    "lot": 341,
    "name": "Lot de 4 tablettes APPLE",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 150,
@@ -8414,15 +8586,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 357565,
    "sku": "260913BA357565",
    "lot": 342,
    "name": "APPLE Macbook pro 16\"",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 450,
@@ -8467,15 +8641,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 384650,
    "sku": "260713BA322018",
    "lot": 343,
    "name": "SONY Playstation 5",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 150,
@@ -8528,15 +8704,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 353517,
    "sku": "260913BA353517",
    "lot": 344,
    "name": "SONY Playstation 4",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 50,
@@ -8585,15 +8763,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 353514,
    "sku": "260913BA353514",
    "lot": 345,
    "name": "MICROSOFT Xbox 360",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 80,
@@ -8644,15 +8824,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 399243,
    "sku": "261113BA399243",
    "lot": 346,
    "name": "XBOX ONE",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 50,
@@ -8689,15 +8871,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 353503,
    "sku": "260913BA353503",
    "lot": 347,
    "name": "NINTENDO Switch edition Zelda",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 150,
@@ -8744,15 +8928,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 399258,
    "sku": "261113BA399258",
    "lot": 348,
    "name": "NINTENDO Switch",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 100,
@@ -8789,15 +8975,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 353509,
    "sku": "260913BA353509",
    "lot": 349,
    "name": "NINTENDO Wii Mini",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 50,
@@ -8854,19 +9042,21 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 357688,
    "sku": "260913BA357688",
    "lot": 350,
    "name": "SEGA Saturn",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 30,
-   "bid": null,
+   "bid": 35,
    "reserve": null,
    "pro": false,
    "auction": 676,
@@ -8915,15 +9105,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 353500,
    "sku": "260913BA353500",
    "lot": 351,
    "name": "SONY Playstation 3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 50,
@@ -8976,15 +9168,17 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 403102,
    "sku": "261113BA403102",
    "lot": 352,
    "name": "Console PLAYSTATION 4 Slim",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T11:00:00+00:00",
    "end": "2026-12-10T09:00:00+00:00",
    "price": 50,
@@ -9035,7 +9229,9 @@
    "km": 874,
    "heures": 9.2,
    "lat": 43.278578,
-   "lon": 5.392632
+   "lon": 5.392632,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 385520,
@@ -10303,8 +10499,8 @@
    "sku": "261169BA396495",
    "lot": 261,
    "name": "Lot de 132 postes téléphoniques",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 30,
@@ -10343,15 +10539,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396499,
    "sku": "261169BA396499",
    "lot": 262,
    "name": "Lot de 13 ordinateurs de bureau",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 70,
@@ -10386,15 +10584,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396523,
    "sku": "261169BA396523",
    "lot": 263,
    "name": "Lot de 30 ordinateurs de bureau HP EliteDesk G4",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 200,
@@ -10427,19 +10627,21 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396533,
    "sku": "261169BA396533",
    "lot": 264,
    "name": "Lot de 8 serveurs informatiques",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 80,
-   "bid": null,
+   "bid": 250,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -10472,15 +10674,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396565,
    "sku": "261169BA396565",
    "lot": 265,
    "name": "Lot de 34 switchs",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 30,
@@ -10513,15 +10717,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396568,
    "sku": "261169BA396568",
    "lot": 266,
    "name": "Lot de 22 routeurs",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 10,
@@ -10566,15 +10772,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396577,
    "sku": "261169BA396577",
    "lot": 267,
    "name": "Lot de 19 toners encre pour imprimante laser",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 10,
@@ -10607,15 +10815,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396602,
    "sku": "261169BA396602",
    "lot": 268,
    "name": "Lot de 3 écrans plats d'ordinateur",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 30,
@@ -10648,19 +10858,21 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396610,
    "sku": "261169BA396610",
    "lot": 269,
    "name": "Lot de 6 ordinateurs portables",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 100,
-   "bid": null,
+   "bid": 175,
    "reserve": null,
    "pro": false,
    "auction": 653,
@@ -10695,15 +10907,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396622,
    "sku": "261169BA396622",
    "lot": 270,
    "name": "Lot de 18 antennes radio omnidirectionnelles",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 50,
@@ -10736,15 +10950,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396637,
    "sku": "261169BA396637",
    "lot": 271,
    "name": "Lot de 12 autocommutateurs téléphoniques",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 10,
@@ -10779,15 +10995,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396646,
    "sku": "261169BA396646",
    "lot": 272,
    "name": "Lot de 2 imprimantes laser noir et blanc",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 10,
@@ -10820,15 +11038,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396660,
    "sku": "261169BA396660",
    "lot": 273,
    "name": "Lot multimédia divers",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 30,
@@ -10861,15 +11081,17 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 396671,
    "sku": "261169BA396671",
    "lot": 274,
    "name": "Lot de câbles VGA 2 m ou 3 m",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-07T08:00:00+00:00",
    "end": "2026-12-09T09:00:00+00:00",
    "price": 30,
@@ -10902,7 +11124,9 @@
    "km": 542,
    "heures": 5.71,
    "lat": 45.464873,
-   "lon": 4.383422
+   "lon": 4.383422,
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 385370,
@@ -11511,8 +11735,8 @@
    "heures": 5.68,
    "lat": 48.587819,
    "lon": 7.755007,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 387003,
@@ -11562,8 +11786,8 @@
    "heures": 5.68,
    "lat": 48.587819,
    "lon": 7.755007,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391442,
@@ -11575,7 +11799,7 @@
    "start": "2026-12-04T08:00:00+00:00",
    "end": "2026-12-08T09:00:00+00:00",
    "price": 220,
-   "bid": 340,
+   "bid": 350,
    "reserve": 0,
    "pro": true,
    "auction": 692,
@@ -11615,8 +11839,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391456,
@@ -11628,7 +11852,7 @@
    "start": "2026-12-04T08:00:00+00:00",
    "end": "2026-12-08T09:00:00+00:00",
    "price": 80,
-   "bid": 140,
+   "bid": 150,
    "reserve": 0,
    "pro": true,
    "auction": 692,
@@ -11660,8 +11884,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 356744,
@@ -11673,7 +11897,7 @@
    "start": "2026-12-04T08:00:00+00:00",
    "end": "2026-12-08T09:00:00+00:00",
    "price": 50,
-   "bid": 70,
+   "bid": 75,
    "reserve": null,
    "pro": true,
    "auction": 692,
@@ -11703,8 +11927,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391250,
@@ -11716,7 +11940,7 @@
    "start": "2026-12-04T08:00:00+00:00",
    "end": "2026-12-08T09:00:00+00:00",
    "price": 30,
-   "bid": 300,
+   "bid": 310,
    "reserve": 0,
    "pro": true,
    "auction": 692,
@@ -11748,8 +11972,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391248,
@@ -11761,7 +11985,7 @@
    "start": "2026-12-04T08:00:00+00:00",
    "end": "2026-12-08T09:00:00+00:00",
    "price": 50,
-   "bid": 75,
+   "bid": 80,
    "reserve": 0,
    "pro": true,
    "auction": 692,
@@ -11793,8 +12017,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376663,
@@ -11806,7 +12030,7 @@
    "start": "2026-12-04T08:00:00+00:00",
    "end": "2026-12-08T09:00:00+00:00",
    "price": 50,
-   "bid": 70,
+   "bid": 75,
    "reserve": null,
    "pro": true,
    "auction": 692,
@@ -11838,8 +12062,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 376650,
@@ -11881,8 +12105,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 391240,
@@ -11930,8 +12154,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 390761,
@@ -11979,8 +12203,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 390090,
@@ -12024,8 +12248,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 356481,
@@ -12071,8 +12295,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 399727,
@@ -12084,7 +12308,7 @@
    "start": "2026-12-04T08:00:00+00:00",
    "end": "2026-12-08T09:00:00+00:00",
    "price": 50,
-   "bid": 155,
+   "bid": 160,
    "reserve": 0,
    "pro": true,
    "auction": 692,
@@ -12126,8 +12350,8 @@
    "heures": 3.8,
    "lat": 48.678228,
    "lon": 5.884397,
-   "bidCheckedAt": "2026-12-07T07:41:02+00:00",
-   "bidCheckAttemptedAt": "2026-12-07T07:41:02+00:00"
+   "bidCheckedAt": "2026-12-07T11:09:11+00:00",
+   "bidCheckAttemptedAt": "2026-12-07T11:09:11+00:00"
   },
   {
    "id": 378325,
