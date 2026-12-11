@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:11:14+00:00",
+ "updated": "2026-12-11T07:39:48+00:00",
  "source": "encheres-domaine.gouv.fr — categorie High tech (46)",
  "count": 122,
  "lots": [
@@ -13,7 +13,7 @@
    "start": "2026-12-07T13:00:00+00:00",
    "end": "2026-12-11T09:00:00+00:00",
    "price": 500,
-   "bid": 4100,
+   "bid": 4550,
    "reserve": null,
    "pro": false,
    "auction": 657,
@@ -69,8 +69,8 @@
    "heures": 7.55,
    "lat": 43.922468,
    "lon": 2.14018,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 343345,
@@ -2271,7 +2271,7 @@
    "start": "2026-12-10T08:00:00+00:00",
    "end": "2026-12-14T09:00:00+00:00",
    "price": 300,
-   "bid": 360,
+   "bid": 380,
    "reserve": null,
    "pro": false,
    "auction": 717,
@@ -2313,8 +2313,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 357345,
@@ -2362,8 +2362,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 403857,
@@ -2421,8 +2421,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 403870,
@@ -2482,8 +2482,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 403322,
@@ -2495,7 +2495,7 @@
    "start": "2026-12-10T08:00:00+00:00",
    "end": "2026-12-14T09:00:00+00:00",
    "price": 150,
-   "bid": 360,
+   "bid": 370,
    "reserve": null,
    "pro": false,
    "auction": 717,
@@ -2533,8 +2533,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 403312,
@@ -2546,7 +2546,7 @@
    "start": "2026-12-10T08:00:00+00:00",
    "end": "2026-12-14T09:00:00+00:00",
    "price": 60,
-   "bid": 85,
+   "bid": 110,
    "reserve": null,
    "pro": false,
    "auction": 717,
@@ -2596,8 +2596,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 405609,
@@ -2665,8 +2665,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 387322,
@@ -2708,8 +2708,8 @@
    "heures": 9.2,
    "lat": 43.278578,
    "lon": 5.392632,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 387324,
@@ -2751,8 +2751,8 @@
    "heures": 9.2,
    "lat": 43.278578,
    "lon": 5.392632,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 403196,
@@ -4710,8 +4710,8 @@
    "heures": 8.11,
    "lat": 43.579203,
    "lon": 1.377862,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 400058,
@@ -4723,7 +4723,7 @@
    "start": "2026-12-07T13:00:00+00:00",
    "end": "2026-12-11T09:00:00+00:00",
    "price": 200,
-   "bid": 620,
+   "bid": 640,
    "reserve": 0,
    "pro": false,
    "auction": 657,
@@ -4775,8 +4775,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 399969,
@@ -4834,8 +4834,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 378981,
@@ -4847,7 +4847,7 @@
    "start": "2026-12-07T13:00:00+00:00",
    "end": "2026-12-11T09:00:00+00:00",
    "price": 400,
-   "bid": 440,
+   "bid": 450,
    "reserve": null,
    "pro": false,
    "auction": 657,
@@ -4895,8 +4895,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 400004,
@@ -4908,7 +4908,7 @@
    "start": "2026-12-07T13:00:00+00:00",
    "end": "2026-12-11T09:00:00+00:00",
    "price": 150,
-   "bid": 260,
+   "bid": 280,
    "reserve": 0,
    "pro": false,
    "auction": 657,
@@ -4952,8 +4952,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 399952,
@@ -5011,8 +5011,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 399986,
@@ -5076,8 +5076,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 399925,
@@ -5167,8 +5167,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 400217,
@@ -5232,8 +5232,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 400525,
@@ -5301,8 +5301,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 400014,
@@ -5350,8 +5350,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 401234,
@@ -5401,8 +5401,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 401238,
@@ -5452,8 +5452,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 402254,
@@ -5511,8 +5511,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 402263,
@@ -5562,8 +5562,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 402276,
@@ -5629,8 +5629,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 402320,
@@ -5680,8 +5680,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 402380,
@@ -5743,8 +5743,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 402395,
@@ -5804,8 +5804,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 398238,
@@ -5865,8 +5865,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 398396,
@@ -5926,8 +5926,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 402428,
@@ -5989,8 +5989,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 402570,
@@ -6048,8 +6048,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 402606,
@@ -6111,8 +6111,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 345538,
@@ -6162,8 +6162,8 @@
    "heures": 8.04,
    "lat": 43.61607,
    "lon": 1.466455,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 368510,
@@ -6209,8 +6209,8 @@
    "heures": 8.06,
    "lat": 43.60279,
    "lon": 1.450292,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 382716,
@@ -6254,8 +6254,8 @@
    "heures": 8.05,
    "lat": 43.610246,
    "lon": 1.442888,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 403198,
@@ -6267,7 +6267,7 @@
    "start": "2026-12-07T13:00:00+00:00",
    "end": "2026-12-11T09:00:00+00:00",
    "price": 100,
-   "bid": null,
+   "bid": 100,
    "reserve": 0,
    "pro": false,
    "auction": 657,
@@ -6315,8 +6315,8 @@
    "heures": 8.05,
    "lat": 43.610246,
    "lon": 1.442888,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   },
   {
    "id": 403241,
@@ -6372,8 +6372,8 @@
    "heures": 8.05,
    "lat": 43.610246,
    "lon": 1.442888,
-   "bidCheckedAt": "2026-12-11T04:11:14+00:00",
-   "bidCheckAttemptedAt": "2026-12-11T04:11:14+00:00"
+   "bidCheckedAt": "2026-12-11T07:39:48+00:00",
+   "bidCheckAttemptedAt": "2026-12-11T07:39:48+00:00"
   }
  ]
 }
