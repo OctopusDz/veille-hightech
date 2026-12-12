@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:09:59+00:00",
+ "updated": "2026-12-12T07:37:06+00:00",
  "source": "encheres-domaine.gouv.fr — categorie High tech (46)",
  "count": 92,
  "lots": [
@@ -2187,10 +2187,10 @@
     "img/401177/20.jpg"
    ],
    "img": "img/401177/0.jpg",
-   "km": 659,
-   "heures": 6.94,
-   "lat": 44.634977,
-   "lon": -0.317711
+   "km": 658,
+   "heures": 6.93,
+   "lat": 44.63955,
+   "lon": -0.307982
   },
   {
    "id": 357348,
@@ -2244,8 +2244,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-12T04:09:59+00:00",
-   "bidCheckAttemptedAt": "2026-12-12T04:09:59+00:00"
+   "bidCheckedAt": "2026-12-12T07:37:06+00:00",
+   "bidCheckAttemptedAt": "2026-12-12T07:37:06+00:00"
   },
   {
    "id": 357345,
@@ -2293,8 +2293,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-12T04:09:59+00:00",
-   "bidCheckAttemptedAt": "2026-12-12T04:09:59+00:00"
+   "bidCheckedAt": "2026-12-12T07:37:06+00:00",
+   "bidCheckAttemptedAt": "2026-12-12T07:37:06+00:00"
   },
   {
    "id": 403857,
@@ -2352,8 +2352,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-12T04:09:59+00:00",
-   "bidCheckAttemptedAt": "2026-12-12T04:09:59+00:00"
+   "bidCheckedAt": "2026-12-12T07:37:06+00:00",
+   "bidCheckAttemptedAt": "2026-12-12T07:37:06+00:00"
   },
   {
    "id": 403870,
@@ -2413,8 +2413,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-12T04:09:59+00:00",
-   "bidCheckAttemptedAt": "2026-12-12T04:09:59+00:00"
+   "bidCheckedAt": "2026-12-12T07:37:06+00:00",
+   "bidCheckAttemptedAt": "2026-12-12T07:37:06+00:00"
   },
   {
    "id": 403322,
@@ -2464,8 +2464,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-12T04:09:59+00:00",
-   "bidCheckAttemptedAt": "2026-12-12T04:09:59+00:00"
+   "bidCheckedAt": "2026-12-12T07:37:06+00:00",
+   "bidCheckAttemptedAt": "2026-12-12T07:37:06+00:00"
   },
   {
    "id": 403312,
@@ -2527,8 +2527,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-12T04:09:59+00:00",
-   "bidCheckAttemptedAt": "2026-12-12T04:09:59+00:00"
+   "bidCheckedAt": "2026-12-12T07:37:06+00:00",
+   "bidCheckAttemptedAt": "2026-12-12T07:37:06+00:00"
   },
   {
    "id": 405609,
@@ -2596,8 +2596,8 @@
    "heures": 2.83,
    "lat": 50.645272,
    "lon": 3.004374,
-   "bidCheckedAt": "2026-12-12T04:09:59+00:00",
-   "bidCheckAttemptedAt": "2026-12-12T04:09:59+00:00"
+   "bidCheckedAt": "2026-12-12T07:37:06+00:00",
+   "bidCheckAttemptedAt": "2026-12-12T07:37:06+00:00"
   },
   {
    "id": 387322,
@@ -2639,8 +2639,8 @@
    "heures": 9.2,
    "lat": 43.278578,
    "lon": 5.392632,
-   "bidCheckedAt": "2026-12-12T04:09:59+00:00",
-   "bidCheckAttemptedAt": "2026-12-12T04:09:59+00:00"
+   "bidCheckedAt": "2026-12-12T07:37:06+00:00",
+   "bidCheckAttemptedAt": "2026-12-12T07:37:06+00:00"
   },
   {
    "id": 387324,
@@ -2682,8 +2682,8 @@
    "heures": 9.2,
    "lat": 43.278578,
    "lon": 5.392632,
-   "bidCheckedAt": "2026-12-12T04:09:59+00:00",
-   "bidCheckAttemptedAt": "2026-12-12T04:09:59+00:00"
+   "bidCheckedAt": "2026-12-12T07:37:06+00:00",
+   "bidCheckAttemptedAt": "2026-12-12T07:37:06+00:00"
   },
   {
    "id": 403196,
