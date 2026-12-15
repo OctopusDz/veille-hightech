@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T11:06:07+00:00",
- "count": 686,
+ "updated": "2026-12-15T04:10:29+00:00",
+ "count": 688,
  "lots": [
   {
    "id": 338443,
@@ -20572,6 +20572,58 @@
    "statutFinal": "Payé - A enlever",
    "url": "https://encheres-domaine.gouv.fr/lot/lot-de-2-ordinateurs-portables-apple-macbook-doo-1.html",
    "archiveLe": "2026-12-14T11:06:07+00:00"
+  },
+  {
+   "id": 387322,
+   "lot": 1,
+   "name": "Ensemble des objets trouvés des départements : 13 - 83 - 84",
+   "desc": "Ensemble des objets trouvés des départements : 13 - 83 - 84 pour l'année 2027",
+   "pro": true,
+   "img": "img/387322/0.jpg",
+   "photos": [
+    "img/387322/0.jpg"
+   ],
+   "city": "MARSEILLE 8EME",
+   "cp": "13008",
+   "depot": "MAGASIN DOMANIAL MARSEILLE",
+   "org": "MARSEILLE",
+   "start": "2026-11-30T08:00:00+00:00",
+   "end": "2026-12-14T22:59:00+00:00",
+   "prixDepart": null,
+   "dernierBid": null,
+   "prixAdjuge": null,
+   "prixRetenu": null,
+   "ecart": null,
+   "vendu": false,
+   "statutFinal": "Vendu - Paiement en attente",
+   "url": "https://encheres-domaine.gouv.fr/lot/ensemble-des-objets-trouves-des-departements-13-83-84-doo-1.html",
+   "archiveLe": "2026-12-15T04:10:29+00:00"
+  },
+  {
+   "id": 387324,
+   "lot": 2,
+   "name": "Ensemble des objets trouvés des départements : 04 - 05 - 06",
+   "desc": "Ensemble des objets trouvés des départements : 04 - 05 - 06 pour l'année 2027",
+   "pro": true,
+   "img": "img/387324/0.jpg",
+   "photos": [
+    "img/387324/0.jpg"
+   ],
+   "city": "MARSEILLE 8EME",
+   "cp": "13008",
+   "depot": "MAGASIN DOMANIAL MARSEILLE",
+   "org": "MARSEILLE",
+   "start": "2026-11-30T08:00:00+00:00",
+   "end": "2026-12-14T22:59:00+00:00",
+   "prixDepart": null,
+   "dernierBid": null,
+   "prixAdjuge": null,
+   "prixRetenu": null,
+   "ecart": null,
+   "vendu": false,
+   "statutFinal": "Vendu - Paiement en attente",
+   "url": "https://encheres-domaine.gouv.fr/lot/ensemble-des-objets-trouves-des-departements-04-05-06-doo-1.html",
+   "archiveLe": "2026-12-15T04:10:29+00:00"
   }
  ]
 }
