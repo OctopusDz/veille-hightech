@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:35:43+00:00",
+ "updated": "2026-12-16T11:06:14+00:00",
  "source": "encheres-domaine.gouv.fr — categorie High tech (46)",
  "count": 83,
  "lots": [
@@ -8,8 +8,8 @@
    "sku": "260886BR343345",
    "lot": 105,
    "name": "2 AutoCom ALCATEL Lucent Omni PCX",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
@@ -44,19 +44,21 @@
    "km": 328,
    "heures": 3.45,
    "lat": 47.467172,
-   "lon": -0.55607
+   "lon": -0.55607,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 357361,
    "sku": "260986BR357361",
    "lot": 106,
    "name": "6 boitiers TINY M73",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 50,
-   "bid": null,
+   "bid": 50,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -85,7 +87,9 @@
    "km": 331,
    "heures": 3.48,
    "lat": 47.445722,
-   "lon": -0.570129
+   "lon": -0.570129,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 398644,
@@ -131,8 +135,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356688,
@@ -174,8 +178,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356685,
@@ -219,8 +223,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356682,
@@ -282,8 +286,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356679,
@@ -295,7 +299,7 @@
    "start": "2026-12-14T08:00:00+00:00",
    "end": "2026-12-17T09:00:00+00:00",
    "price": 300,
-   "bid": null,
+   "bid": 310,
    "reserve": null,
    "pro": false,
    "auction": 695,
@@ -329,8 +333,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 377464,
@@ -342,7 +346,7 @@
    "start": "2026-12-14T08:00:00+00:00",
    "end": "2026-12-17T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 250,
    "reserve": null,
    "pro": false,
    "auction": 695,
@@ -374,8 +378,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356676,
@@ -419,8 +423,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356673,
@@ -466,8 +470,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356670,
@@ -515,8 +519,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356667,
@@ -528,7 +532,7 @@
    "start": "2026-12-14T08:00:00+00:00",
    "end": "2026-12-17T09:00:00+00:00",
    "price": 600,
-   "bid": null,
+   "bid": 600,
    "reserve": null,
    "pro": false,
    "auction": 695,
@@ -564,8 +568,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356664,
@@ -613,8 +617,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 356661,
@@ -662,8 +666,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 405464,
@@ -709,8 +713,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 405489,
@@ -722,7 +726,7 @@
    "start": "2026-12-14T08:00:00+00:00",
    "end": "2026-12-17T09:00:00+00:00",
    "price": 70,
-   "bid": 195,
+   "bid": 290,
    "reserve": null,
    "pro": false,
    "auction": 695,
@@ -756,8 +760,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 401168,
@@ -809,8 +813,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 314466,
@@ -822,7 +826,7 @@
    "start": "2026-12-14T08:00:00+00:00",
    "end": "2026-12-17T09:00:00+00:00",
    "price": 90,
-   "bid": 100,
+   "bid": 150,
    "reserve": null,
    "pro": false,
    "auction": 695,
@@ -872,8 +876,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 404677,
@@ -939,8 +943,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385308,
@@ -1004,8 +1008,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 389784,
@@ -1063,8 +1067,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385714,
@@ -1112,8 +1116,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 389916,
@@ -1157,8 +1161,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 37950,
@@ -1218,8 +1222,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 37953,
@@ -1277,8 +1281,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385321,
@@ -1334,8 +1338,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 404717,
@@ -1405,8 +1409,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 404597,
@@ -1448,8 +1452,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 404477,
@@ -1501,8 +1505,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 404492,
@@ -1560,8 +1564,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 404642,
@@ -1625,8 +1629,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 308281,
@@ -1638,7 +1642,7 @@
    "start": "2026-12-14T08:00:00+00:00",
    "end": "2026-12-17T09:00:00+00:00",
    "price": 100,
-   "bid": 120,
+   "bid": 135,
    "reserve": null,
    "pro": false,
    "auction": 695,
@@ -1674,8 +1678,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 330602,
@@ -1721,8 +1725,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 4674,
@@ -1768,8 +1772,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 4677,
@@ -1815,8 +1819,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 4680,
@@ -1862,8 +1866,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 4623,
@@ -1913,8 +1917,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 405100,
@@ -1966,8 +1970,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 405136,
@@ -1979,7 +1983,7 @@
    "start": "2026-12-14T08:00:00+00:00",
    "end": "2026-12-17T09:00:00+00:00",
    "price": 100,
-   "bid": 140,
+   "bid": 160,
    "reserve": null,
    "pro": false,
    "auction": 695,
@@ -2021,8 +2025,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 405659,
@@ -2076,8 +2080,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 405686,
@@ -2129,8 +2133,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 342155,
@@ -2188,8 +2192,8 @@
    "heures": 6.76,
    "lat": 44.841683,
    "lon": -0.601088,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 401177,
@@ -2271,8 +2275,8 @@
    "heures": 6.94,
    "lat": 44.634977,
    "lon": -0.317711,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 403196,
@@ -2314,8 +2318,8 @@
    "heures": 96.72,
    "lat": 4.893944,
    "lon": -52.343366,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 403199,
@@ -2357,8 +2361,8 @@
    "heures": 96.72,
    "lat": 4.893944,
    "lon": -52.343366,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385520,
@@ -2404,8 +2408,8 @@
    "heures": 5.79,
    "lat": 45.193579,
    "lon": 0.728594,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385517,
@@ -2447,8 +2451,8 @@
    "heures": 5.79,
    "lat": 45.193579,
    "lon": 0.728594,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385514,
@@ -2490,8 +2494,8 @@
    "heures": 5.79,
    "lat": 45.193579,
    "lon": 0.728594,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385511,
@@ -2533,8 +2537,8 @@
    "heures": 5.79,
    "lat": 45.193579,
    "lon": 0.728594,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385388,
@@ -2576,20 +2580,20 @@
    "heures": 5.79,
    "lat": 45.193579,
    "lon": 0.728594,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 352790,
    "sku": "260986BR352790",
    "lot": 121,
    "name": "PS5 ASSASSIN'S CREED",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 320,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -2630,19 +2634,21 @@
    ],
    "img": "img/352790/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 354339,
    "sku": "260986BR354339",
    "lot": 123,
    "name": "Playstation Portal",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 70,
-   "bid": null,
+   "bid": 85,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -2677,19 +2683,21 @@
    ],
    "img": "img/354339/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 354330,
    "sku": "260986BR354330",
    "lot": 124,
    "name": "PS5",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 300,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -2724,19 +2732,21 @@
    ],
    "img": "img/354330/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 315627,
    "sku": "260786BR315627",
    "lot": 125,
    "name": "PS5 SLIM",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 260,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -2771,15 +2781,17 @@
    ],
    "img": "img/315627/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 341773,
    "sku": "260886BR341773",
    "lot": 126,
    "name": "lot de Manettes Nintendo Switch",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 150,
@@ -2818,19 +2830,21 @@
    ],
    "img": "img/341773/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 354329,
    "sku": "260986BR354329",
    "lot": 127,
    "name": "NINTENDO Switch",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 80,
-   "bid": null,
+   "bid": 80,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -2869,19 +2883,21 @@
    ],
    "img": "img/354329/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 394505,
    "sku": "261186BR394505",
    "lot": 130,
    "name": "Console PS5 + 2 manettes",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 280,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -2922,19 +2938,21 @@
    ],
    "img": "img/394505/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 279865,
    "sku": "260586BR279865",
    "lot": 131,
    "name": "Console PlayStion Portal",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 70,
-   "bid": null,
+   "bid": 80,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -2969,15 +2987,17 @@
    ],
    "img": "img/279865/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 280104,
    "sku": "260586BR280104",
    "lot": 132,
    "name": "Vidéo projecteur RICOH PJ WUL 5670",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 350,
@@ -3022,15 +3042,17 @@
    ],
    "img": "img/280104/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 401109,
    "sku": "261186BA401109",
    "lot": 135,
    "name": "Lot PlayStation Portal et jeu enceinte Bose",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 80,
@@ -3087,19 +3109,21 @@
    ],
    "img": "img/401109/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 401133,
    "sku": "261186BA401133",
    "lot": 136,
    "name": "PlayStion 5 avec 2 manettes",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 370,
    "reserve": 0,
    "pro": false,
    "auction": 727,
@@ -3136,19 +3160,21 @@
    ],
    "img": "img/401133/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 401155,
    "sku": "261186BA401155",
    "lot": 137,
    "name": "PlayStation 5 avec Casque et manettes",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 260,
-   "bid": null,
+   "bid": 270,
    "reserve": 0,
    "pro": false,
    "auction": 727,
@@ -3181,19 +3207,21 @@
    ],
    "img": "img/401155/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 280268,
    "sku": "260586BR280268",
    "lot": 138,
    "name": "Console de jeux PlayStation 5",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": null,
+   "bid": 260,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -3232,15 +3260,17 @@
    ],
    "img": "img/280268/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 402757,
    "sku": "261186BA402757",
    "lot": 143,
    "name": "Home cinéma ONKYO 5.1",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 50,
@@ -3287,15 +3317,17 @@
    ],
    "img": "img/402757/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 402765,
    "sku": "261186BA402765",
    "lot": 144,
    "name": "Lot TV et PS4",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 50,
@@ -3352,15 +3384,17 @@
    ],
    "img": "img/402765/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 403086,
    "sku": "261186BA403086",
    "lot": 145,
    "name": "Lot téléphone et tablette et PC",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 80,
@@ -3413,19 +3447,21 @@
    ],
    "img": "img/403086/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 400422,
    "sku": "261186BA400422",
    "lot": 147,
    "name": "Un téléviseur TCL 50 pouces",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 90,
-   "bid": null,
+   "bid": 90,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -3462,19 +3498,21 @@
    ],
    "img": "img/400422/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 399555,
    "sku": "261186BA399555",
    "lot": 148,
    "name": "Un drône DJI Ultra Light Mini 3",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 50,
-   "bid": null,
+   "bid": 55,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -3519,15 +3557,17 @@
    ],
    "img": "img/399555/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 403238,
    "sku": "261186BA403238",
    "lot": 150,
    "name": "PS4 avec caisson de de basse avec amplificateur Mercury",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 50,
@@ -3580,15 +3620,17 @@
    ],
    "img": "img/403238/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 354334,
    "sku": "260986BR354334",
    "lot": 151,
    "name": "Casque VR SONY PlayStation",
-   "status": 13,
-   "statusLabel": "Vente à venir",
+   "status": 14,
+   "statusLabel": "Vente en cours",
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 40,
@@ -3629,7 +3671,9 @@
    ],
    "img": "img/354334/0.jpg",
    "km": null,
-   "heures": null
+   "heures": null,
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385370,
@@ -3673,8 +3717,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385364,
@@ -3718,8 +3762,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385385,
@@ -3763,8 +3807,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385361,
@@ -3808,8 +3852,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385382,
@@ -3853,8 +3897,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385358,
@@ -3898,8 +3942,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385379,
@@ -3943,8 +3987,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385376,
@@ -3988,8 +4032,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385373,
@@ -4033,8 +4077,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385397,
@@ -4078,8 +4122,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385406,
@@ -4123,8 +4167,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385403,
@@ -4168,8 +4212,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   },
   {
    "id": 385400,
@@ -4213,8 +4257,8 @@
    "heures": 8.72,
    "lat": 43.661788,
    "lon": -1.315738,
-   "bidCheckedAt": "2026-12-16T07:35:43+00:00",
-   "bidCheckAttemptedAt": "2026-12-16T07:35:43+00:00"
+   "bidCheckedAt": "2026-12-16T11:06:14+00:00",
+   "bidCheckAttemptedAt": "2026-12-16T11:06:14+00:00"
   }
  ]
 }
