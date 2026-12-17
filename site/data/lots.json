@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:03:16+00:00",
+ "updated": "2026-12-17T19:04:47+00:00",
  "source": "encheres-domaine.gouv.fr — categorie High tech (46)",
  "count": 24,
  "lots": [
@@ -45,8 +45,8 @@
    "heures": 3.45,
    "lat": 47.467172,
    "lon": -0.55607,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 357361,
@@ -58,7 +58,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 50,
-   "bid": 50,
+   "bid": 75,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -88,8 +88,8 @@
    "heures": 3.48,
    "lat": 47.445722,
    "lon": -0.570129,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 403196,
@@ -131,8 +131,8 @@
    "heures": 96.72,
    "lat": 4.893944,
    "lon": -52.343366,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 403199,
@@ -144,7 +144,7 @@
    "start": "2026-12-15T12:00:00+00:00",
    "end": "2026-12-18T12:00:00+00:00",
    "price": 100,
-   "bid": null,
+   "bid": 100,
    "reserve": null,
    "pro": false,
    "auction": 749,
@@ -174,8 +174,8 @@
    "heures": 96.72,
    "lat": 4.893944,
    "lon": -52.343366,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 352790,
@@ -187,7 +187,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": 430,
+   "bid": 440,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -229,8 +229,8 @@
    "img": "img/352790/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 354339,
@@ -242,7 +242,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 70,
-   "bid": 95,
+   "bid": 100,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -278,8 +278,8 @@
    "img": "img/354339/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 354330,
@@ -291,7 +291,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": 350,
+   "bid": 360,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -327,8 +327,8 @@
    "img": "img/354330/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 315627,
@@ -340,7 +340,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": 310,
+   "bid": 470,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -376,8 +376,8 @@
    "img": "img/315627/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 341773,
@@ -389,7 +389,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 150,
-   "bid": null,
+   "bid": 175,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -425,8 +425,8 @@
    "img": "img/341773/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 354329,
@@ -478,8 +478,8 @@
    "img": "img/354329/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 394505,
@@ -491,7 +491,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": 320,
+   "bid": 360,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -533,8 +533,8 @@
    "img": "img/394505/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 279865,
@@ -582,8 +582,8 @@
    "img": "img/279865/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 280104,
@@ -637,8 +637,8 @@
    "img": "img/280104/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 401109,
@@ -704,8 +704,8 @@
    "img": "img/401109/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 401133,
@@ -755,8 +755,8 @@
    "img": "img/401133/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 401155,
@@ -768,7 +768,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 260,
-   "bid": 310,
+   "bid": 450,
    "reserve": 0,
    "pro": false,
    "auction": 727,
@@ -802,8 +802,8 @@
    "img": "img/401155/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 280268,
@@ -815,7 +815,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 250,
-   "bid": 290,
+   "bid": 320,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -855,8 +855,8 @@
    "img": "img/280268/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 402757,
@@ -912,8 +912,8 @@
    "img": "img/402757/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 402765,
@@ -925,7 +925,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 50,
-   "bid": 50,
+   "bid": 85,
    "reserve": 0,
    "pro": false,
    "auction": 727,
@@ -979,8 +979,8 @@
    "img": "img/402765/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 403086,
@@ -1042,8 +1042,8 @@
    "img": "img/403086/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 400422,
@@ -1093,8 +1093,8 @@
    "img": "img/400422/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 399555,
@@ -1106,7 +1106,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 50,
-   "bid": 95,
+   "bid": 100,
    "reserve": null,
    "pro": false,
    "auction": 727,
@@ -1152,8 +1152,8 @@
    "img": "img/399555/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 403238,
@@ -1165,7 +1165,7 @@
    "start": "2026-12-16T08:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "price": 50,
-   "bid": 50,
+   "bid": 60,
    "reserve": 0,
    "pro": false,
    "auction": 727,
@@ -1215,8 +1215,8 @@
    "img": "img/403238/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   },
   {
    "id": 354334,
@@ -1266,8 +1266,8 @@
    "img": "img/354334/0.jpg",
    "km": null,
    "heures": null,
-   "bidCheckedAt": "2026-12-17T15:03:16+00:00",
-   "bidCheckAttemptedAt": "2026-12-17T15:03:16+00:00"
+   "bidCheckedAt": "2026-12-17T19:04:47+00:00",
+   "bidCheckAttemptedAt": "2026-12-17T19:04:47+00:00"
   }
  ]
 }
